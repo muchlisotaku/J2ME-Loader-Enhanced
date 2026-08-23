@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#111111">
+
+    <TextView
+        android:id="@+id/tv_gg_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1A00E676"
+        android:padding="8dp"
+        android:text="Belum terhubung"
+        android:textColor="#00E676"
+        android:fontFamily="monospace"
+        android:textSize="12sp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btn_attach"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Attach Demo Memory"
+        android:backgroundTint="#00E676"
+        android:textColor="#000000"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+
+        <EditText
+            android:id="@+id/et_search_value"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Nilai..."
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:inputType="text"
+            android:singleLine="true"/>
+
+        <Spinner
+            android:id="@+id/spinner_type"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp">
+
+        <Button
+            android:id="@+id/btn_search"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="Search"
+            android:textSize="12sp"
+            android:backgroundTint="#1565C0"
+            android:enabled="false"/>
+
+        <Button
+            android:id="@+id/btn_refine"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="Refine"
+            android:textSize="12sp"
+            android:backgroundTint="#6A1B9A"
+            android:enabled="false"/>
+
+        <Button
+            android:id="@+id/btn_filter_changed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Changed"
+            android:textSize="12sp"
+            android:backgroundTint="#BF360C"
+            android:enabled="false"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_result_count"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="0 hasil"
+        android:textColor="#AAAAAA"
+        android:textSize="12sp"/>
+
+    <ListView
+        android:id="@+id/list_gg_results"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#222222"
+        android:dividerHeight="1dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp">
+
+        <Button
+            android:id="@+id/btn_undo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="Undo Patch"
+            android:textSize="12sp"
+            android:backgroundTint="#37474F"
+            android:enabled="false"/>
+
+        <Button
+            android:id="@+id/btn_unfreeze_all"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Unfreeze All"
+            android:textSize="12sp"
+            android:backgroundTint="#37474F"
+            android:enabled="false"/>
+    </LinearLayout>
+
+</LinearLayout>

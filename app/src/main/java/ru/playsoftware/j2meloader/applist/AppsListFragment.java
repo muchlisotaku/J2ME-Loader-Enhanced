@@ -264,6 +264,22 @@ public class AppsListFragment extends ListFragment {
 			InstallerDialog.newInstance(appItem.getId()).show(getParentFragmentManager(), "installer");
 		} else if (itemId == R.id.action_context_delete) {
 			alertDelete(appItem);
+		} else if (itemId == R.id.action_context_scan_string) {
+			String jarPath = appItem.getPathExt() + Config.MIDLET_RES_FILE;
+			Intent intentScanStr = new Intent(requireActivity(),
+					ru.playsoftware.j2meloader.scanner.ScanStringActivity.class);
+			intentScanStr.putExtra(ru.playsoftware.j2meloader.scanner.ScanStringActivity.EXTRA_JAR_PATH, jarPath);
+			startActivity(intentScanStr);
+		} else if (itemId == R.id.action_context_scan_class) {
+			String jarPath = appItem.getPathExt() + Config.MIDLET_RES_FILE;
+			Intent intentScanClass = new Intent(requireActivity(),
+					ru.playsoftware.j2meloader.scanner.ScanClassActivity.class);
+			intentScanClass.putExtra(ru.playsoftware.j2meloader.scanner.ScanClassActivity.EXTRA_JAR_PATH, jarPath);
+			startActivity(intentScanClass);
+		} else if (itemId == R.id.action_context_gameguardian) {
+			Intent intentGG = new Intent(requireActivity(),
+					ru.playsoftware.j2meloader.gameguardian.GameGuardianActivity.class);
+			startActivity(intentGG);
 		} else {
 			return super.onContextItemSelected(item);
 		}
@@ -361,6 +377,18 @@ public class AppsListFragment extends ListFragment {
 			activity.finish();
 		} else if (itemId == R.id.action_sort) {
 			showSortDialog();
+		} else if (itemId == R.id.action_scan_string) {
+			Intent intentScanStr = new Intent(activity,
+					ru.playsoftware.j2meloader.scanner.ScanStringActivity.class);
+			startActivity(intentScanStr);
+		} else if (itemId == R.id.action_scan_class) {
+			Intent intentScanClass = new Intent(activity,
+					ru.playsoftware.j2meloader.scanner.ScanClassActivity.class);
+			startActivity(intentScanClass);
+		} else if (itemId == R.id.action_gameguardian) {
+			Intent intentGG = new Intent(activity,
+					ru.playsoftware.j2meloader.gameguardian.GameGuardianActivity.class);
+			startActivity(intentGG);
 		}
 		return false;
 	}

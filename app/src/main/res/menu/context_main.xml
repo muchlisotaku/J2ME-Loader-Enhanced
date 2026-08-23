@@ -15,4 +15,17 @@
     <item
         android:id="@+id/action_context_delete"
         android:title="@string/action_context_delete" />
+
+    <item
+        android:id="@+id/action_context_scan_string"
+        android:title="Scan String" />
+
+    <item
+        android:id="@+id/action_context_scan_class"
+        android:title="Scan Class / PNG" />
+
+    <item
+        android:id="@+id/action_context_gameguardian"
+        android:title="GameGuardian" />
+
 </menu>

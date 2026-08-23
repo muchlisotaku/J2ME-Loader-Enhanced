@@ -162,6 +162,21 @@
         <receiver
             android:name="com.nokia.mid.ui.NotificationBroadcastReceiver"
             android:process=":midlet" />
+
+        <!-- Enhanced Features -->
+        <activity
+            android:name=".scanner.ScanStringActivity"
+            android:exported="false"
+            android:label="Scan String" />
+        <activity
+            android:name=".scanner.ScanClassActivity"
+            android:exported="false"
+            android:label="Scan Class" />
+        <activity
+            android:name=".gameguardian.GameGuardianActivity"
+            android:exported="false"
+            android:label="GameGuardian" />
+
     </application>
 
 </manifest>

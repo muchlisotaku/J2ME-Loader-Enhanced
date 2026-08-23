@@ -40,4 +40,19 @@
         android:title="@string/exit"
         app:showAsAction="never" />
 
+    <item
+        android:id="@+id/action_scan_string"
+        android:title="Scan String"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_scan_class"
+        android:title="Scan Class / PNG"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_gameguardian"
+        android:title="GameGuardian"
+        app:showAsAction="never" />
+
 </menu>
